@@ -1,0 +1,23 @@
+{
+  "name": "linear-to-rss",
+  "version": "1.0.0",
+  "description": "Converts active Linear issues into an RSS feed",
+  "license": "MIT",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@linear/sdk": "^29.0.0",
+    "express": "^5.1.0",
+    "feed": "^4.2.2"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.2",
+    "@types/node": "^22.15.3",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3"
+  }
+}
